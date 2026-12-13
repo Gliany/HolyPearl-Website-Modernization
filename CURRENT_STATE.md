@@ -1,21 +1,21 @@
 # HolyPearl · Mission 01
 
-**13 December 2026 · G0 completed · T03 pending local Windows execution**
+**13 December 2026 · G0 completed · T03 local capture authorized**
 
 The owner accepted [G0](https://github.com/Gliany/HolyPearl-Website-Modernization/issues/7#issuecomment-7675801352). [PR #24](https://github.com/Gliany/HolyPearl-Website-Modernization/pull/24) merged as [d986941](https://github.com/Gliany/HolyPearl-Website-Modernization/commit/d98694105f1977cb82aae8f86a43c810c73810c2). The verified tree matches reviewed head 0ef639e. Both #7 and #14 stay open. The objective is standard WordPress publishing and no active WooCommerce dependencies by **31 December 2026**.
 
-Start with [agent instructions](AGENTS.md), [the live delivery record](https://github.com/Gliany/HolyPearl-Website-Modernization/issues/14) and the [Windows recovery procedure](WINDOWS_RECOVERY.md). The owner chose a local Windows operator. G1 defaults are accepted in principle only. The current session did not initiate any backup, transfer, restore or website change. No G1 execution permission has been recorded at this checkpoint.
+Start with [agent instructions](AGENTS.md), the [latest results on #14](https://github.com/Gliany/HolyPearl-Website-Modernization/issues/14) and the [Windows procedure](WINDOWS_RECOVERY.md). The [local capture decision](https://github.com/Gliany/HolyPearl-Website-Modernization/issues/14#issuecomment-7680422376) replaces earlier T03 approval, offsite and custody requirements.
 
-**Next** — OPS checks the approved local environment, vault, operator, custodians, independent key and security review, access limits and an explicit T03 window. Capture remains blocked until the owner confirms those details and authorizes T03. Previous dates are estimates. Separate backup options were observed on both dashboards. Coverage, custody, portability and recovery remain unproven.
+**Next** — OPS owns the [existing Windows run](https://github.com/Gliany/HolyPearl-Website-Modernization/issues/14#issuecomment-7680393667). Verify the local Production and Staging archives independently. Read later issue evidence before any retry. Keep restore readiness separate from basic integrity. No new capture authorization is needed.
 
 ## What governs the work
 
-Use the latest dated owner decision under [#14](https://github.com/Gliany/HolyPearl-Website-Modernization/issues/14) and the workflow in [#7](https://github.com/Gliany/HolyPearl-Website-Modernization/issues/7). Earlier plans are evidence for their dates. Recheck live state before acting. Record the task, environment, revision, reviewer, findings, limitations, reversal and deployment status separately.
+Use the latest dated owner decision under [#14](https://github.com/Gliany/HolyPearl-Website-Modernization/issues/14) and the workflow in [#7](https://github.com/Gliany/HolyPearl-Website-Modernization/issues/7). Earlier plans are evidence for their dates. Recheck live state before acting. Report meaningful results once. Include revision, reviewer and rollback evidence for high-risk changes.
 
 | Work | Boundary for this mission |
 | --- | --- |
 | T01–T02 · G0 | Completed and verified through #24. A new documentation change requires its own merge decision. |
-| T03–T05 · G1 | With separate owner authorization for each operation, prove separate recovery sets, isolation and witnessed restores for both environments. |
+| T03–T05 · G1 | Local downloads and integrity checks authorized. Protect the original sites. Isolate and prove recovery before risky changes. |
 | T06–T12 | Reconcile the complete source, secure history, verify Staging readiness and agree on routes and recovery limits before development. |
 | T13–T21 | Build only after approval. Preview and validate the conversion in restricted Staging before retiring dependencies individually, core last. |
 | T22–T32 | Require independent QA, SEO and security evidence, a timed reversal, explicit Production decisions and post-release verification. |
@@ -57,9 +57,9 @@ This is the handover snapshot. Read subsequent evidence on the linked issues bef
 | --- | --- | --- | --- | --- | --- |
 | T01 · Register Mission 01 | REL / SEC | None | G0 | [#7](https://github.com/Gliany/HolyPearl-Website-Modernization/issues/7) | Completed · registration on #7 and #14, reconciled in #24. |
 | T02 · Recover the documentation base | REL / QA | T01 | G0 | [#7](https://github.com/Gliany/HolyPearl-Website-Modernization/issues/7) | Verified · #24 merged, matching tree on main. |
-| T03 · Secure both recovery sets | OPS / SEC | T02 | G1 | [#14](https://github.com/Gliany/HolyPearl-Website-Modernization/issues/14) | Pending local execution · SEC must verify two complete encrypted sets and both custodians’ readbacks. |
+| T03 · Secure both recovery sets | OPS / self-check | T02 | G1 | [#14](https://github.com/Gliany/HolyPearl-Website-Modernization/issues/14) | Local scope authorized · two protected downloads, archive and component tests, SHA-256 manifests. Check latest results before retrying. |
 | T04 · Isolate the test environments | OPS / SEC | T03 | G1 | [#14](https://github.com/Gliany/HolyPearl-Website-Modernization/issues/14) | Blocked · verify access controls, outbound isolation and reversibility. |
-| T05 · Demonstrate restoration | OPS / QA | T03, T04 | G1 | [#14](https://github.com/Gliany/HolyPearl-Website-Modernization/issues/14) | Blocked · witness both timed restores and verify hashes and recovery limits. |
+| T05 · Demonstrate restoration | OPS / QA | T03, T04 | G1 | [#14](https://github.com/Gliany/HolyPearl-Website-Modernization/issues/14) | Blocked · test both recoveries on isolated copies after restore approval. |
 | T06 · Inventory every catalog row | MIG / QA | T03 | G1 | [#14](https://github.com/Gliany/HolyPearl-Website-Modernization/issues/14) | Blocked · approve read-only scope and reconcile every field and relationship. |
 | T07 · Prove private history retrieval | SEC / MIG | T05, T06 | G1 | [#14](https://github.com/Gliany/HolyPearl-Website-Modernization/issues/14) | Prove restricted retrieval, retention and history reconciliation. |
 | T08 · Lock the URL inventory | SEO / WEB | T06 | G1 | [#14](https://github.com/Gliany/HolyPearl-Website-Modernization/issues/14) | Freeze legacy paths, aliases, canonicals and expected outcomes. |
