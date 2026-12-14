@@ -1,12 +1,12 @@
 # HolyPearl · Mission 01
 
-**13 December 2026 · G0 completed · T03 local capture authorized**
+**14 December 2026 · G0 and T03 complete · Existing Staging only**
 
 The owner accepted [G0](https://github.com/Gliany/HolyPearl-Website-Modernization/issues/7#issuecomment-7675801352). [PR #24](https://github.com/Gliany/HolyPearl-Website-Modernization/pull/24) merged as [d986941](https://github.com/Gliany/HolyPearl-Website-Modernization/commit/d98694105f1977cb82aae8f86a43c810c73810c2). The verified tree matches reviewed head 0ef639e. Both #7 and #14 stay open. The objective is standard WordPress publishing and no active WooCommerce dependencies by **31 December 2026**.
 
-Start with [agent instructions](AGENTS.md), the [latest results on #14](https://github.com/Gliany/HolyPearl-Website-Modernization/issues/14) and the [Windows procedure](WINDOWS_RECOVERY.md). The [local capture decision](https://github.com/Gliany/HolyPearl-Website-Modernization/issues/14#issuecomment-7680422376) replaces earlier T03 approval, offsite and custody requirements.
+Use the [working instructions](AGENTS.md), [delivery results in #14](https://github.com/Gliany/HolyPearl-Website-Modernization/issues/14), [T03 evidence](https://github.com/Gliany/HolyPearl-Website-Modernization/issues/14#issuecomment-7680694687) and [recovery procedure](WINDOWS_RECOVERY.md). The existing WordPress.com Staging site is the development, migration and test environment. Preserve it in place. No local WordPress setup unless a concrete requirement cannot be met on Staging. Do not touch Production before final approval.
 
-**Next** — OPS owns the [existing Windows run](https://github.com/Gliany/HolyPearl-Website-Modernization/issues/14#issuecomment-7680393667). Verify the local Production and Staging archives independently. Read later issue evidence before any retry. Keep restore readiness separate from basic integrity. No new capture authorization is needed.
+**Next** — Run T04 Staging checks and T06 read-only inventory in parallel. T05 confirms hosted recovery point availability. Refresh that check before changes and test the migration reversal on Staging in T26. No blanket restore or database sync.
 
 ## What governs the work
 
@@ -15,10 +15,10 @@ Use the latest dated owner decision under [#14](https://github.com/Gliany/HolyPe
 | Work | Boundary for this mission |
 | --- | --- |
 | T01–T02 · G0 | Completed and verified through #24. A new documentation change requires its own merge decision. |
-| T03–T05 · G1 | Local downloads and integrity checks authorized. Protect the original sites. Isolate and prove recovery before risky changes. |
+| T03–T05 · G1 | Both local archives passed. Check hosted Staging access, outbound controls, preservation and rollback readiness before writes. |
 | T06–T12 | Reconcile the complete source, secure history, verify Staging readiness and agree on routes and recovery limits before development. |
 | T13–T21 | Build only after approval. Preview and validate the conversion in restricted Staging before retiring dependencies individually, core last. |
-| T22–T32 | Require independent QA, SEO and security evidence, a timed reversal, explicit Production decisions and post-release verification. |
+| T22–T32 | Require independent QA, SEO and security evidence, a timed Staging reversal, explicit Production decisions and post-release verification. |
 | T33 · G7 | Physical uninstall requires a separate decision after acceptance. Keep unresolved removal criteria tracked in #14. |
 
 ## Preserved decisions
@@ -35,7 +35,9 @@ The 13 December review confirmed that WooCommerce remains active. The public inv
 
 The current homepage is 3702. Retain the existing wedding, checking and catalog journeys. Recheck the Home link, rendered directions target at /contact/#store-map and legacy wishlist output. The September map check no longer establishes a pass. Verify contact behavior without sending a message. Analytics markup alone does not prove delivery.
 
-Independent recovery, full variation reconciliation and Staging readiness remain unverified. Preserve content unique to each environment. The release lead coordinates, security reviews disclosure, QA independently verifies the candidate and the owner controls each approval. Keep restricted findings and restore evidence private.
+On 14 December a read-only check confirmed the linked Staging site, active Jetpack Backup, and five completed points flagged restorable without warnings. Latest checked point started 14 December at 10:32 UTC. No restore record or preflight result was returned. No restore was executed. A Staging sample counted 23 pages and 2 posts across published, draft, private, pending and scheduled states. These totals exclude products and are a cross-check only. Preserve every Staging-only item and its visibility. Verify access restrictions before work. The site listing did not show private mode.
+
+Full inventory, security clearance and tested rollback remain open. The release lead coordinates, security reviews disclosure, QA independently verifies the candidate and the owner controls each approval. Keep restricted findings and restore evidence private.
 
 ## Evidence index and issue ownership
 
@@ -51,43 +53,47 @@ Earlier homepage overrides, access helpers and deployment packages are excluded.
 
 ## Task register
 
-This is the handover snapshot. Read subsequent evidence on the linked issues before selecting work. Lead and reviewer are roles, not GitHub user assignments. A dependency passing never grants the next approval. Tasks after T03 are planned and unverified. A release failure requires the approved rollback for its stage.
+This is the handover snapshot. Read subsequent evidence on the linked issues before selecting work. Lead and reviewer are roles, not GitHub user assignments. A dependency passing never grants the next approval. Use the task-specific evidence below. A release failure requires the approved rollback for its stage.
 
 | Task | Lead / review | Needs | Gate | Tracking | Status and acceptance evidence |
 | --- | --- | --- | --- | --- | --- |
 | T01 · Register Mission 01 | REL / SEC | None | G0 | [#7](https://github.com/Gliany/HolyPearl-Website-Modernization/issues/7) | Completed · registration on #7 and #14, reconciled in #24. |
 | T02 · Recover the documentation base | REL / QA | T01 | G0 | [#7](https://github.com/Gliany/HolyPearl-Website-Modernization/issues/7) | Verified · #24 merged, matching tree on main. |
-| T03 · Secure both recovery sets | OPS / self-check | T02 | G1 | [#14](https://github.com/Gliany/HolyPearl-Website-Modernization/issues/14) | Local scope authorized · two protected downloads, archive and component tests, SHA-256 manifests. Check latest results before retrying. |
-| T04 · Isolate the test environments | OPS / SEC | T03 | G1 | [#14](https://github.com/Gliany/HolyPearl-Website-Modernization/issues/14) | Blocked · verify access controls, outbound isolation and reversibility. |
-| T05 · Demonstrate restoration | OPS / QA | T03, T04 | G1 | [#14](https://github.com/Gliany/HolyPearl-Website-Modernization/issues/14) | Blocked · test both recoveries on isolated copies after restore approval. |
-| T06 · Inventory every catalog row | MIG / QA | T03 | G1 | [#14](https://github.com/Gliany/HolyPearl-Website-Modernization/issues/14) | Blocked · approve read-only scope and reconcile every field and relationship. |
-| T07 · Prove private history retrieval | SEC / MIG | T05, T06 | G1 | [#14](https://github.com/Gliany/HolyPearl-Website-Modernization/issues/14) | Prove restricted retrieval, retention and history reconciliation. |
+| T03 · Secure both recovery sets | OPS / self-check | T02 | G1 | [#14](https://github.com/Gliany/HolyPearl-Website-Modernization/issues/14) | Complete for local capture · [T03 evidence](https://github.com/Gliany/HolyPearl-Website-Modernization/issues/14#issuecomment-7680694687). Separate protected archives passed integrity, component and hash checks. No repeat download. |
+| T04 · Protect existing Staging | OPS / SEC | T03 | G1 | [#14](https://github.com/Gliany/HolyPearl-Website-Modernization/issues/14) | Open · verify access restrictions, no indexing, outbound safeguards, and preserve current content and configuration. No reset or clone. |
+| T05 · Check Staging rollback availability | OPS / QA | T03 | G1 | [#14](https://github.com/Gliany/HolyPearl-Website-Modernization/issues/14) | Verified 14 Dec · Jetpack offers eligible points. Refresh before writes and preserve intervening edits. Restore execution untested. See T26 for reversal testing. |
+| T06 · Reconcile catalog and Staging content | MIG / QA | T03 | G1 | [#14](https://github.com/Gliany/HolyPearl-Website-Modernization/issues/14) | Open in parallel with T04 · use existing protected archives read-only and current Staging. Reconcile IDs, drafts, variations, metadata, media and site-specific differences. No live Production access. |
+| T07 · Verify private history access | SEC / MIG | T06 | G1 | [#14](https://github.com/Gliany/HolyPearl-Website-Modernization/issues/14) | Verify recoverability from restricted archive records without importing customer history into Staging. Keep sensitive evidence private. |
 | T08 · Lock the URL inventory | SEO / WEB | T06 | G1 | [#14](https://github.com/Gliany/HolyPearl-Website-Modernization/issues/14) | Freeze legacy paths, aliases, canonicals and expected outcomes. |
-| T09 · Validate the Astra fix | SEC / QA | T04, T05 | G2 | [#10](https://github.com/Gliany/HolyPearl-Website-Modernization/issues/10) | Verify the approved Staging remediation and independent clearance. |
-| T10 · Trace commerce dependencies | INT / CAT | T04, T06 | G1 | [#14](https://github.com/Gliany/HolyPearl-Website-Modernization/issues/14) | Map every commerce caller, job, integration and safe reversal. |
+| T09 · Validate the Astra fix on Staging | SEC / QA | T04, T05, T06 | G2 | [#10](https://github.com/Gliany/HolyPearl-Website-Modernization/issues/10) | Confirm baseline preserved. Verify authorized remediation and independent clearance before development. |
+| T10 · Trace commerce dependencies | INT / CAT | T06 | G1 | [#14](https://github.com/Gliany/HolyPearl-Website-Modernization/issues/14) | Map calls, jobs, integrations and safe reversal from the inventories alongside URL work. |
 | T11 · Define publishing behavior | WEB / QA | T04, T08 | G1 | [#20](https://github.com/Gliany/HolyPearl-Website-Modernization/issues/20) | Approve blog discovery, navigation and current guide preservation. |
 | T12 · Freeze the design contract | REL / SEC | T07, T08, T09, T10, T11 | G2 | [#14](https://github.com/Gliany/HolyPearl-Website-Modernization/issues/14) | Sign schema, scope, route policy and recovery limits before build. |
-| T13 · Build the site plugin | CAT / WEB | T12 | G2 | [#14](https://github.com/Gliany/HolyPearl-Website-Modernization/issues/14) | Pass isolated rendering and editor tests without commerce dependencies. |
+| T13 · Build the catalog plugin on Staging | CAT / WEB | T12 | G2 | [#14](https://github.com/Gliany/HolyPearl-Website-Modernization/issues/14) | Verify editor and rendering behavior on protected Staging without commerce dependencies. |
 | T14 · Build conversion and reversal | MIG / CAT | T12 | G2 | [#14](https://github.com/Gliany/HolyPearl-Website-Modernization/issues/14) | Prove repeatable dry runs, conflict stops and exact inverse. |
-| T15 · Prepare site and blog changes | WEB / SEO | T12 | G2 | [#20](https://github.com/Gliany/HolyPearl-Website-Modernization/issues/20) | Verify blog, navigation, directions and contact on a copy. |
+| T15 · Prepare site and blog changes | WEB / SEO | T12 | G2 | [#20](https://github.com/Gliany/HolyPearl-Website-Modernization/issues/20) | Verify navigation, directions, contact and publishing on existing Staging. |
 | T16 · Prepare integration shutdown | INT / SEC | T12 | G2 | [#14](https://github.com/Gliany/HolyPearl-Website-Modernization/issues/14) | Review dependency order, state capture and reversibility. |
 | T17 · Create the independent harness | QA / SEO | T12 | G2 | [#14](https://github.com/Gliany/HolyPearl-Website-Modernization/issues/14) | Prove fixtures detect omissions, visibility errors and broken routes. |
-| T18 · Preview the migration | MIG / QA | T13, T14, T15, T16, T17 | G3 | [#14](https://github.com/Gliany/HolyPearl-Website-Modernization/issues/14) | Approve repeatable no-write preview with no unresolved conflicts. |
-| T19 · Convert on restricted Staging | MIG / OPS | T18 | G3 | [#14](https://github.com/Gliany/HolyPearl-Website-Modernization/issues/14) | Approve separately, verify all records and keep rollback available. |
+| T18 · Preview the Staging migration | MIG / QA | T13, T14, T15, T16, T17 | G3 | [#14](https://github.com/Gliany/HolyPearl-Website-Modernization/issues/14) | Refresh the baseline. Repeat a no-write preview on Staging with no unexplained differences. Verify reversal logic before conversion. |
+| T19 · Convert in place on Staging | MIG / OPS | T18, T05 | G3 | [#14](https://github.com/Gliany/HolyPearl-Website-Modernization/issues/14) | Recheck a current point and preserve newer edits. Apply only approved changes with before-images. No overwrite or sync. |
 | T20 · Sign off before retirement | QA / SEO | T19 | G3 | [#14](https://github.com/Gliany/HolyPearl-Website-Modernization/issues/14) | Independently sign parity before any retirement. |
 | T21 · Disable dependencies in order | CAT / OPS | T20 | G4 | [#14](https://github.com/Gliany/HolyPearl-Website-Modernization/issues/14) | Verify each approved Staging step with core last. No uninstall. |
 | T22 · Run functional and data QA | QA / REL | T21 | G4 | [#14](https://github.com/Gliany/HolyPearl-Website-Modernization/issues/14) | Pass independent functional, data, accessibility and regression tests. |
 | T23 · Certify SEO continuity | SEO / QA | T21 | G4 | [#14](https://github.com/Gliany/HolyPearl-Website-Modernization/issues/14) | Check all frozen routes and SEO outputs without exceptions. |
 | T24 · Certify security and history | SEC / OPS | T21 | G4 | [#14](https://github.com/Gliany/HolyPearl-Website-Modernization/issues/14) | Verify security and private recovery with no exposure. |
 | T25 · Freeze the release candidate | REL / QA | T22, T23, T24 | G4 | [#14](https://github.com/Gliany/HolyPearl-Website-Modernization/issues/14) | Freeze one reviewed candidate. Repeat tests after any change. |
-| T26 · Rehearse the full reversal | OPS / QA | T25 | G4 | [#14](https://github.com/Gliany/HolyPearl-Website-Modernization/issues/14) | Time the isolated forward change, reversal and replay. |
-| T27 · Convene go or no-go | REL / SEC | T26 | G4 | [#7](https://github.com/Gliany/HolyPearl-Website-Modernization/issues/7) | Obtain a documented go decision for that revision only. |
-| T28 · Verify Production prerequisites | OPS / QA | T27 | G5 | [#14](https://github.com/Gliany/HolyPearl-Website-Modernization/issues/14) | Authorize separate Production prerequisites and verify final baseline. |
+| T26 · Rehearse reversal on Staging | OPS / QA | T25 | G4 | [#14](https://github.com/Gliany/HolyPearl-Website-Modernization/issues/14) | Time the approved journal reversal and replay on Staging. Verify all original and newer work. Stop on drift. No routine full-site restore. |
+| T27 · Approve the release candidate | REL / SEC | T26 | G4 | [#7](https://github.com/Gliany/HolyPearl-Website-Modernization/issues/7) | Obtain final owner approval for the exact candidate before any Production access. |
+| T28 · Verify Production prerequisites | OPS / QA | T27 | G5 | [#14](https://github.com/Gliany/HolyPearl-Website-Modernization/issues/14) | After final approval only, verify a fresh recovery point, reconcile drift and check rollback time. Never push the Staging database. |
 | T29 · Convert Production under lock | MIG / QA | T28 | G5 | [#14](https://github.com/Gliany/HolyPearl-Website-Modernization/issues/14) | Require final approval, write lock, independent parity and rollback reserve. |
 | T30 · Switch and verify Production | OPS / SEC | T29 | G6 | [#14](https://github.com/Gliany/HolyPearl-Website-Modernization/issues/14) | Only after owner accepts live parity. Validate before reopening. |
 | T31 · Run the 24-hour review | QA / SEO | T30 | G6 | [#14](https://github.com/Gliany/HolyPearl-Website-Modernization/issues/14) | Verify 24-hour outcomes and new writes. |
 | T32 · Decide acceptance at 48 hours | REL / QA | T31 | G6 | [#14](https://github.com/Gliany/HolyPearl-Website-Modernization/issues/14) | Record 48-hour owner acceptance or blockers. |
 | T33 · Retire inactive files separately | CAT / SEC | T32 | G7 | [#14](https://github.com/Gliany/HolyPearl-Website-Modernization/issues/14) | Separate post-acceptance decision per environment. No data purge. |
+
+### Target dates · December 2026
+
+14–17 · Staging readiness, inventory, security and design in parallel where dependencies allow. 18–22 · Build and preview. 23–25 · Convert, verify parity, then disable dependencies on Staging. 26–28 · Independent testing, timed rollback and release decision. 29 · Target approved Production release. 30–31 · Check 24 and 48 hours after release. Delay release if unresolved risks remain.
 
 ### Recovery boundaries
 
